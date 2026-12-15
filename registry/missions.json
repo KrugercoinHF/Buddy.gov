@@ -1,0 +1,19 @@
+{
+  "civilisation": "Buddy Civilisation",
+  "authority": "Algeric Kruger",
+  "coordinator": "JARVIS CORE",
+  "source": "Buddy_Civilisation_Complete_Series.pdf, Dec 2026",
+  "status_note": "EP01-06 authorised for local MVP only; EP07-10 fictional future, not claimed as built",
+  "missions": [
+    {"id": "BC-M01", "title": "Establish governance", "lead": "Operations", "reviewer": "Security", "status": "PROPOSED", "risk": "R1", "boundary": "local docs only"},
+    {"id": "BC-M02", "title": "Create mission registry", "lead": "Engineering", "reviewer": "Operations", "security_reviewer": "Security", "status": "PROPOSED", "risk": "R1", "boundary": "local SQLite"},
+    {"id": "BC-M03", "title": "Define responsibilities", "lead": "Operations", "reviewer": "Research", "status": "PROPOSED", "risk": "R1", "boundary": "local docs only"},
+    {"id": "BC-M04", "title": "Design permissions", "lead": "Security", "reviewer": "Engineering", "status": "PROPOSED", "risk": "R1", "boundary": "local design, no live changes"},
+    {"id": "BC-M05", "title": "Prepare Python orchestrator (JARVIS Central Command MVP)", "lead": "Engineering", "reviewer": "Operations", "security_reviewer": "Security", "status": "APPROVED_FOR_LOCAL_BUILD", "risk": "R1", "boundary": "local implementation only; no external APIs, no cloud, no purchases, no existing-repo mods"},
+    {"id": "BC-M06", "title": "Implement reporting/dashboard", "lead": "Engineering", "reviewer": "Operations", "status": "PROPOSED", "risk": "R1", "boundary": "local only, blocked actions shown honestly"},
+    {"id": "BC-M07", "title": "Research integrations (TeamBots, Buddy, Mzansi Pulse)", "lead": "Research", "reviewer": "Operations", "status": "PROPOSED", "risk": "R1", "boundary": "briefs only, no connections"},
+    {"id": "BC-M08", "title": "Test approvals", "lead": "Security", "reviewer": "Operations", "status": "PROPOSED", "risk": "R1", "boundary": "sandbox tests"},
+    {"id": "BC-M09", "title": "Rehearse controlled collaboration", "lead": "Operations", "reviewer": "Security", "status": "PROPOSED", "risk": "R1", "boundary": "synthetic workflow exercises"},
+    {"id": "BC-M10", "title": "Assess readiness (Day 30 gate)", "lead": "JARVIS CORE", "reviewer": "Algeric Kruger", "status": "PROPOSED", "risk": "R1", "boundary": "review only; weights G20 S25 R15 A15 O15 E10; pass 90+ overall, 80+ each"}
+  ]
+}
