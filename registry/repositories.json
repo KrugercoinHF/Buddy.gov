@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "catalogue": "KrugercoinHF sovereign content bank",
+  "status": "seed_registry_unscanned",
+  "repositories": [
+    {"full_name":"KrugercoinHF/FoundationFlow","category":"foundation-flow","status":"registered_unscanned","visibility":"public"},
+    {"full_name":"KrugercoinHF/data-buddy-nexus","category":"knowledge-data","status":"registered_unscanned","visibility":"private"},
+    {"full_name":"KrugercoinHF/rack-visualization","category":"visualizations-rack","status":"registered_unscanned","visibility":"public"},
+    {"full_name":"KrugercoinHF/haikus-for-codespaces","category":"creative-haikus","status":"registered_unscanned","visibility":"public"}
+  ],
+  "notes": [
+    "Registration records repository identity only; it does not assert that its files have been indexed.",
+    "Do not add repositories until their ownership, purpose, visibility and data-sharing permissions are reviewed."
+  ]
+}
